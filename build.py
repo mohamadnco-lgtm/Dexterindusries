@@ -27,7 +27,7 @@ def head(title,desc,active):
 <main>
 '''
 def footer(two=False):
-    office='''<div><h3>Visit our office</h3><p>Office No. 203, Turning Point,<br>Waghawadi Road, Bhavnagar - 364001</p><span class="label">Mobile</span><a class="phone" href="%s">%s</a></div>'''%(TEL,PHONE)
+    office='''<div><h3>Visit our office</h3><p>Office No. 203, Turning Point,<br>Waghawadi Road, Bhavnagar - 364001</p><span class="label">Follow us</span><div class="social"><a href="https://www.instagram.com/YOUR_USERNAME" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener">Facebook</a><a href="https://www.ebay.com/str/YOUR_STORE" target="_blank" rel="noopener">eBay Store</a><a href="https://www.linkedin.com/company/YOUR_COMPANY" target="_blank" rel="noopener">LinkedIn</a></div></div>'''
     msg='''<div class="box"><h3>Contact message</h3><p>Tell us the equipment you need and we will reply with availability and price.</p><span class="label" style="margin-top:0">Mobile</span><a class="phone" href="%s">%s</a><p style="margin-top:1.2rem"><a class="btn" href="contact.html">Send a message</a></p></div>'''%(TEL,PHONE)
     mp=f'''<div class="box"><h3>Find us on the map</h3><p>Turning Point Complex, Waghawadi Road, Bhavnagar, Gujarat.</p><a class="maplink" href="{MAP}" target="_blank" rel="noopener">Open in Google Maps</a></div>'''
     body=f'<div class="footer-grid two">{office.replace("<div>","<div class=\"box\">",1)}{mp}</div>' if two else f'<div class="footer-grid">{office}{msg}{mp}</div>'

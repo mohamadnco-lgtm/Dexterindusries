@@ -134,3 +134,8 @@ textarea{min-height:140px;resize:vertical}
 }
 @media(max-width:560px){.cards.c4,.cards.c3{grid-template-columns:1fr}.brand-name{font-size:1rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* social links */
+.social{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
+.social a{color:var(--yellow);border:1px solid var(--yellow);border-radius:6px;padding:.4rem .9rem;font-size:.9rem;font-weight:600;text-decoration:none}
+.social a:hover,.social a:focus-visible{background:var(--yellow);color:var(--black)}
