@@ -136,6 +136,7 @@ textarea{min-height:140px;resize:vertical}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
 /* social links */
-.social{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
-.social a{color:var(--yellow);border:1px solid var(--yellow);border-radius:6px;padding:.4rem .9rem;font-size:.9rem;font-weight:600;text-decoration:none}
-.social a:hover,.social a:focus-visible{background:var(--yellow);color:var(--black)}
+.social{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.6rem}
+.social a{display:grid;place-items:center;width:46px;height:46px;background:#000;color:#fff;border:1px solid #333;border-radius:10px;font-size:1.35rem;text-decoration:none}
+.social a:hover,.social a:focus-visible{color:var(--yellow);border-color:var(--yellow)}
+.social .fa-ebay{font-size:1.1em}

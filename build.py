@@ -17,6 +17,7 @@ def head(title,desc,active):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -27,7 +28,7 @@ def head(title,desc,active):
 <main>
 '''
 def footer(two=False):
-    office='''<div><h3>Visit our office</h3><p>Office No. 203, Turning Point,<br>Waghawadi Road, Bhavnagar - 364001</p><span class="label">Follow us</span><div class="social"><a href="https://www.instagram.com/YOUR_USERNAME" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener">Facebook</a><a href="https://www.ebay.com/str/YOUR_STORE" target="_blank" rel="noopener">eBay Store</a><a href="https://www.linkedin.com/company/YOUR_COMPANY" target="_blank" rel="noopener">LinkedIn</a></div></div>'''
+    office='''<div><h3>Visit our office</h3><p>Office No. 203, Turning Point,<br>Waghawadi Road, Bhavnagar - 364001</p><span class="label">Follow us</span><div class="social"><a href="https://www.instagram.com/YOUR_USERNAME" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.facebook.com/YOUR_PAGE" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a><a href="https://www.ebay.com/str/YOUR_STORE" target="_blank" rel="noopener" aria-label="eBay Store" title="eBay Store"><i class="fa-brands fa-ebay" aria-hidden="true"></i></a><a href="https://www.linkedin.com/company/YOUR_COMPANY" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></div></div>'''
     msg='''<div class="box"><h3>Contact message</h3><p>Tell us the equipment you need and we will reply with availability and price.</p><span class="label" style="margin-top:0">Mobile</span><a class="phone" href="%s">%s</a><p style="margin-top:1.2rem"><a class="btn" href="contact.html">Send a message</a></p></div>'''%(TEL,PHONE)
     mp=f'''<div class="box"><h3>Find us on the map</h3><p>Turning Point Complex, Waghawadi Road, Bhavnagar, Gujarat.</p><a class="maplink" href="{MAP}" target="_blank" rel="noopener">Open in Google Maps</a></div>'''
     body=f'<div class="footer-grid two">{office.replace("<div>","<div class=\"box\">",1)}{mp}</div>' if two else f'<div class="footer-grid">{office}{msg}{mp}</div>'
